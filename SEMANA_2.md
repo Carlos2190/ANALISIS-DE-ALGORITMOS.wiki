@@ -1,4 +1,4 @@
-# Capítulo 2: Algoritmia Elemental (Brassard G.)
+# Capítulo 2: Algoritmia Elemental (Fundamentos dealgoritmia; Brassard G)
 
 ## Introducción
 El capítulo aborda los conceptos fundamentales de la algoritmia y la importancia de tener una base sólida para abordar problemas computacionales.
