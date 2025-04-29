@@ -74,7 +74,13 @@ public class MergeSort {
         
         System.out.println("\nArray ordenado:");
         for (int num : array) {
-            System.out.print(num + " ");
+       
+     System.out.print(num + " ");
         }
     }
 }
+
+
+![Ej](https://github.com/user-attachments/assets/92dd4850-4d01-4dba-93e5-f0b34119599f)
+
+
