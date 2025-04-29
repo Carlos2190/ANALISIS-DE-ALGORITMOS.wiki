@@ -22,8 +22,5 @@ Se presentan varias estrategias para diseñar algoritmos, incluidas:
 - **Programación Dinámica**
 - **Algoritmos Codiciosos**
 
-## Ejemplos Prácticos
-El capítulo incluye ejemplos de algoritmos simples que ilustran los conceptos presentados, así como su implementación en diferentes estructuras de datos.
-
 ## Conclusión
 Este capítulo establece una base sólida sobre la teoría de algoritmos y estructuras de datos, destacando su papel crucial en la resolución de problemas computacionales y la optimización en el desarrollo de software. Esto sienta las bases para el análisis y diseño de algoritmos que serán explorados en capítulos posteriores.
