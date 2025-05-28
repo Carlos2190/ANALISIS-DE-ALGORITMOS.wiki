@@ -7,7 +7,7 @@
 * Demostrar
 ```java
 public class Fibonacci {
-    public static int fibonacci(int n) {
+    public static int Fibonacci(int n) {
         if (n <= 1) return n;
         int a = 0, c = 1, temp;
         for (int i = 2; i <= n; i++) {
