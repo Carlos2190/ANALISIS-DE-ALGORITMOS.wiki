@@ -27,7 +27,7 @@ Supongamos un bucle `for` que recorre `n` elementos:
 for (i = 0; i < n; i++) {
   // operacion O(1)
 }
-
+```
 ## Principales estructuras de control
 
 ### 1. Condicionales (`if`, `else`)
