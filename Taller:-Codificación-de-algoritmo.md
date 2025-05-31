@@ -1,8 +1,9 @@
 # Taller 
 
 ## Codificación de algoritmo
-* Registre su aporte con n descripción de la manera en que desarrolló y cual es el resultado.
-*"La función merge toma un arreglo A y fusiona los dos subarreglos ordenados A[p...q] y A[q+1...r] en un solo subarreglo ordenado A[p...r]. La función utiliza arreglos temporales para guardar los subarreglos, luego los fusiona de vuelta en el arreglo original en orden ordenado. El resultado final es que los elementos en el rango A[p...r] están ordenados. En el ejemplo, el arreglo {10, 12, 20, 5, 18, 22} con p=0, q=2 y r=5 se fusiona de tal manera que el subarreglo {10, 12, 20, 5, 18, 22} se convierte en {5, 10, 12, 18, 20, 22}.
+* Registre su aporte con n descripción de la manera en que desarrolló y cual es el resultado
+
+*La función merge toma un arreglo A y fusiona los dos subarreglos ordenados A[p...q] y A[q+1...r] en un solo subarreglo ordenado A[p...r]. La función utiliza arreglos temporales para guardar los subarreglos, luego los fusiona de vuelta en el arreglo original en orden ordenado. El resultado final es que los elementos en el rango A[p...r] están ordenados. En el ejemplo, el arreglo {10, 12, 20, 5, 18, 22} con p=0, q=2 y r=5 se fusiona de tal manera que el subarreglo {10, 12, 20, 5, 18, 22} se convierte en {5, 10, 12, 18, 20, 22}
 
 ```java
 public class MergeSort {
