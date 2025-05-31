@@ -1,9 +1,14 @@
-# Taller 
+# Taller
 
 ## Codificación de algoritmo
-* Registre su aporte con n descripción de la manera en que desarrolló y cual es el resultado
 
-*La función merge toma un arreglo A y fusiona los dos subarreglos ordenados A[p...q] y A[q+1...r] en un solo subarreglo ordenado A[p...r]. La función utiliza arreglos temporales para guardar los subarreglos, luego los fusiona de vuelta en el arreglo original en orden ordenado. El resultado final es que los elementos en el rango A[p...r] están ordenados. En el ejemplo, el arreglo {10, 12, 20, 5, 18, 22} con p=0, q=2 y r=5 se fusiona de tal manera que el subarreglo {10, 12, 20, 5, 18, 22} se convierte en {5, 10, 12, 18, 20, 22}
+*   Registre su aporte con una descripción de la manera en que desarrolló y cuál es el resultado:
+
+Mi contribución consistió en implementar el algoritmo Merge Sort en Java. El desarrollo se realizó en dos partes principales: la función `merge` y la función `mergeSort`.
+
+La función `merge` toma un arreglo `A` y fusiona los dos subarreglos ordenados `A[p...q]` y `A[q+1...r]` en un solo subarreglo ordenado `A[p...r]`. Para ello, utiliza arreglos temporales para guardar los subarreglos, luego los fusiona de vuelta en el arreglo original en orden ordenado. El resultado final es que los elementos en el rango `A[p...r]` están ordenados.  Por ejemplo, si tuviéramos el arreglo `{10, 12, 20, 5, 18, 22}` con `p=0`, `q=2` y `r=5`, la función `merge` lo modificaría de tal manera que el subarreglo resultante sería `{5, 10, 12, 18, 20, 22}`.
+
+La función `mergeSort`, por su parte, implementa el algoritmo de ordenamiento Merge Sort. Este algoritmo funciona dividiendo recursivamente el arreglo en mitades más pequeñas hasta que cada subarreglo contiene un solo elemento (que se considera ordenado). Luego, la función `merge` se utiliza para fusionar estas mitades de manera ordenada, construyendo recursivamente arreglos ordenados más grandes hasta que todo el arreglo original esté ordenado. Así, `mergeSort` utiliza `merge` como una subrutina para lograr el ordenamiento completo del arreglo.
 
 ```java
 public class MergeSort {
