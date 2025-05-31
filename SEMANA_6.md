@@ -27,3 +27,19 @@ Supongamos un bucle `for` que recorre `n` elementos:
 for (i = 0; i < n; i++) {
   // operacion O(1)
 }
+
+## Principales estructuras de control
+
+### 1. Condicionales (`if`, `else`)
+- Permiten ejecutar bloques de código en función de una evaluación lógica.
+- El análisis se centra en la evaluación de la condición y en los bloques que se ejecutan.
+- Normalmente, la evaluación de condiciones simples es coste O(1), aunque condiciones complejas pueden variar.
+
+### 2. Bucles (`for`, `while`)
+- Ejecutan repetidamente un bloque de código mientras la condición sea verdadera.
+- La complejidad depende del número de iteraciones, que generalmente está relacionado con el tamaño de entrada `n`.
+- Ejemplo:
+```c
+for (i = 0; i < n; i++) {
+  // operación O(1)
+}
