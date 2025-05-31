@@ -4,7 +4,7 @@
 
 *   Registre su aporte con una descripción de la manera en que desarrolló y cuál es el resultado:
 
-ConsistE en implementar el algoritmo Merge Sort en Java. El desarrollo se realizó en dos partes principales: la función `merge` y la función `mergeSort`.
+Consiste en implementar el algoritmo Merge Sort en Java. El desarrollo se realizó en dos partes principales: la función `merge` y la función `mergeSort`.
 
 La función `merge` toma un arreglo `A` y fusiona los dos subarreglos ordenados `A[p...q]` y `A[q+1...r]` en un solo subarreglo ordenado `A[p...r]`. Para ello, utiliza arreglos temporales para guardar los subarreglos, luego los fusiona de vuelta en el arreglo original en orden ordenado. El resultado final es que los elementos en el rango `A[p...r]` están ordenados.  Por ejemplo, si tuviéramos el arreglo `{10, 12, 20, 5, 18, 22}` con `p=0`, `q=2` y `r=5`, la función `merge` lo modificaría de tal manera que el subarreglo resultante sería `{5, 10, 12, 18, 20, 22}`.
 
