@@ -39,7 +39,3 @@ for (i = 0; i < n; i++) {
 - Ejecutan repetidamente un bloque de código mientras la condición sea verdadera.
 - La complejidad depende del número de iteraciones, que generalmente está relacionado con el tamaño de entrada `n`.
 - Ejemplo:
-```c
-for (i = 0; i < n; i++) {
-  // operación O(1)
-}
