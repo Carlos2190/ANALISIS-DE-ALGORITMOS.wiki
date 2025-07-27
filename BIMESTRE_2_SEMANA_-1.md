@@ -1,6 +1,6 @@
-# 📘 Lectura: Algoritmos Voraces – Brassard & Bratley (2006)
+# Algoritmos Voraces – Brassard & Bratley (2006)
 
-## 🧠 Introducción
+## Introducción
 
 Los **algoritmos voraces (greedy algorithms)** son una estrategia de diseño algorítmico utilizada para resolver problemas de optimización. Su característica principal es tomar decisiones que parecen óptimas en el momento actual, sin reconsiderar decisiones pasadas ni explorar futuras posibilidades.
 
@@ -8,7 +8,7 @@ Esta estrategia se estudia ampliamente en el **Capítulo 6 del libro de Brassard
 
 ---
 
-## ⚙️ Fundamento de los Algoritmos Voraces
+## Fundamento de los Algoritmos Voraces
 
 Un algoritmo voraz sigue este enfoque:
 
@@ -22,7 +22,7 @@ Un algoritmo voraz sigue este enfoque:
 
 ---
 
-## 📌 Ejemplos Clásicos del Libro
+## Ejemplos Clásicos del Libro
 
 1. **Problema de la mochila fraccionaria (Fractional Knapsack):**
    - Se puede tomar fracciones de objetos.
@@ -43,7 +43,7 @@ Un algoritmo voraz sigue este enfoque:
 
 ---
 
-## 💡 Ventajas y Desventajas
+##  Ventajas y Desventajas
 
 | Ventajas                            | Desventajas                                     |
 |-------------------------------------|--------------------------------------------------|
@@ -51,14 +51,6 @@ Un algoritmo voraz sigue este enfoque:
 | Eficiente en tiempo                 | Puede requerir demostración rigurosa de corrección |
 | Funciona bien con problemas específicos | No explora múltiples soluciones como DP o BT    |
 
----
-
-## 📘 Recomendación de Lectura Complementaria
-
-- Brassard, G., & Bratley, P. (2006). **Fundamentals of Algorithmics**. Prentice Hall.
-  - Capítulo 6: *Greedy Algorithms*.
-  - Presenta teoría, pseudocódigo, y ejercicios.
-  - Ideal para estudiantes de algoritmos intermedios.
 
 ---
 
@@ -68,19 +60,6 @@ Un algoritmo voraz sigue este enfoque:
 - Compresión de datos (Huffman)
 - Planificación de tareas
 - Selección de actividades
-
----
-
-## 📝 Notas Personales
-
-> Este capítulo ayuda a comprender cuándo un enfoque voraz es suficiente y cuándo se necesita recurrir a estrategias más completas como la programación dinámica o el backtracking.
-
----
-
-## 🔗 Recursos Adicionales
-
-- [Video explicativo de Algoritmos Voraces (YouTube)](https://www.youtube.com/watch?v=ARf9TL3hdFw)
-- [Greedy Algorithms en GeeksforGeeks](https://www.geeksforgeeks.org/greedy-algorithms/)
 
 ---
 
