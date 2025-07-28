@@ -42,9 +42,6 @@ Este algoritmo se apoya en:
    - Marcarlo como visitado.
    - Para cada vecino, si el camino a través del nodo actual es más corto, actualizar su distancia.
 
-### Complejidad:
-- **O(V²)** usando listas simples.
-- **O((V + E) log V)** usando colas de prioridad (heap binario).
 
 ---
 
