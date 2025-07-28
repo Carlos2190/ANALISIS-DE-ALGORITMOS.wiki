@@ -24,7 +24,7 @@ Tanto **Cormen et al. (2022)** en el capítulo 4 como **Brassard & Bratley (2006
 
 ---
 
-## Ejemplos Clásicos
+## Ejemplos 
 
 ### 1. **Merge Sort (Ordenamiento por fusión)**
 - Divide la lista en mitades.
