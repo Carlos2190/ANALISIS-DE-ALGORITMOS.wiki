@@ -2,79 +2,83 @@
 
 ## Introducción
 
-Los **algoritmos probabilistas** son aquellos que emplean el azar como parte de su lógica de decisión. A diferencia de los algoritmos deterministas, estos pueden ofrecer distintas salidas o comportamientos aún con los mismos datos de entrada, dependiendo de las elecciones aleatorias realizadas durante la ejecución.
+Los **algoritmos probabilistas** incorporan el azar en su proceso de cálculo para tomar decisiones. A diferencia de los métodos deterministas, su comportamiento puede variar entre ejecuciones, incluso si los datos de entrada son los mismos.
 
-En el capítulo 10 del libro **Brassard & Bratley (2006)**, se analiza esta clase de algoritmos como una forma eficiente y poderosa de resolver ciertos problemas complejos donde los métodos deterministas serían más costosos o impracticables.
+Según el capítulo 10 de **Brassard & Bratley (2006)**, estos algoritmos ofrecen soluciones eficientes a problemas que, de otra forma, serían demasiado costosos en tiempo o recursos computacionales si se resolvieran de manera tradicional.
 
 ---
 
 ## Fundamento de los Algoritmos Probabilistas
 
-Los algoritmos probabilistas se apoyan en **generadores de números aleatorios** y en principios de **teoría de la probabilidad**. Su análisis se realiza en términos de **probabilidad de éxito, error esperado o tiempo promedio**.
+Los algoritmos probabilistas se fundamentan en la idea de que introducir aleatoriedad puede, paradójicamente, **reducir el tiempo promedio de ejecución** o **simplificar la lógica algorítmica**.
 
-### Tipos principales:
+### Clasificación:
 
-1. **Algoritmos de Monte Carlo:**
-   - Siempre se ejecutan en tiempo acotado.
-   - Pueden dar una respuesta incorrecta con baja probabilidad.
-   - Ejemplo: Prueba de primalidad probabilística.
+- **Monte Carlo:**  
+  Devuelven un resultado con alta probabilidad de ser correcto. Suelen tener tiempo de ejecución fijo.  
+  ✔️ Precisión controlada  
+  ⚠️ Riesgo de error no nulo
 
-2. **Algoritmos de Las Vegas:**
-   - Siempre dan una respuesta correcta.
-   - El tiempo de ejecución es una variable aleatoria.
-   - Ejemplo: Algoritmo de selección aleatoria para encontrar el k-ésimo menor.
-
----
-
-## Ejemplos 
-
-1. **Pruebas de primalidad (Monte Carlo):**
-   - En lugar de verificar todos los posibles divisores, el algoritmo elige bases aleatorias y prueba propiedades que solo los primos cumplen.
-   - Puede identificar un número como primo con alta confianza, aunque con pequeño margen de error.
-
-2. **Selección aleatoria (Las Vegas):**
-   - Se elige un pivote al azar (como en QuickSort).
-   - Se descarta parte de los datos según el resultado.
-   - Se repite hasta encontrar el elemento buscado.
-   - Siempre correcto, pero su tiempo varía con cada ejecución.
+- **Las Vegas:**  
+  Siempre devuelven el resultado correcto, pero el **tiempo de ejecución es aleatorio**.  
+  ✔️ Precisión garantizada  
+  ⚠️ No se garantiza eficiencia en todos los casos
 
 ---
 
-## Ventajas y Desventajas
+## Ejemplos del Libro
 
-| Ventajas                                        | Desventajas                                     |
-|-------------------------------------------------|--------------------------------------------------|
-| Rápidos y eficientes para grandes entradas      | Introducen incertidumbre                        |
-| Útiles en problemas donde los deterministas fallan| Puede ser difícil garantizar tiempo de ejecución|
-| Simples de implementar en muchos casos          | Requieren análisis probabilístico riguroso      |
+### Prueba de Primalidad Probabilística
 
----
+Se basa en elegir **números aleatorios** y verificar propiedades que solo los primos cumplen. Si el número pasa múltiples pruebas, se asume que es primo con alta probabilidad.
 
-## Aplicaciones Prácticas
+- Tipo: **Monte Carlo**
+- Uso: Criptografía
 
-- Criptografía moderna
-- Simulación y modelado estadístico
-- Compresión y transmisión de datos
-- Biología computacional
-- Procesamiento de señales
+### Selección Aleatoria del k-ésimo Elemento
+
+Se elige un pivote al azar y se aplica una lógica similar a QuickSort, reduciendo el conjunto hasta encontrar el elemento deseado.
+
+- Tipo: **Las Vegas**
+- Uso: Estadísticas y análisis de grandes volúmenes de datos
 
 ---
 
-## Comparación con Algoritmos Deterministas
+## Ventajas y Desafíos
 
-| Característica       | Determinista                         | Probabilista                        |
-|----------------------|---------------------------------------|-------------------------------------|
-| Respuesta            | Siempre igual                         | Puede variar                        |
-| Tiempo de ejecución  | Fijo (o predecible)                   | Aleatorio (esperanza conocida)      |
-| Garantía de corrección | Sí                                   | Depende del tipo (Monte Carlo/Las Vegas) |
-| Usado cuando         | El problema es estructurado y claro   | El problema es complejo o ineficiente de resolver exactamente |
+| Ventajas                                 | Desafíos                                      |
+|------------------------------------------|-----------------------------------------------|
+| Resolución de problemas complejos        | Puede ser difícil garantizar consistencia      |
+| Reducción del tiempo esperado            | Dependencia de generadores de aleatoriedad     |
+| Sencillez en ciertos diseños algorítmicos| Análisis más complejo que en algoritmos clásicos|
+
+---
+
+## Casos de Uso Comunes
+
+- **Pruebas criptográficas de números primos**
+- **Simulaciones estadísticas y modelos estocásticos**
+- **Compresión de información**
+- **Algoritmos evolutivos y aprendizaje automático**
+- **Sistemas de búsqueda aproximada**
+
+---
+
+## Diferencias frente a otros algoritmos
+
+| Criterio              | Probabilista                        | Determinista                          |
+|-----------------------|--------------------------------------|----------------------------------------|
+| Comportamiento        | Basado en azar                      | Totalmente predecible                 |
+| Resultado             | Puede variar                        | Siempre el mismo                     |
+| Tiempo de ejecución   | Aleatorio o esperado                | Determinado o acotado                |
+| Corrección            | Confiable o garantizada (según tipo)| Garantizada siempre                  |
 
 ---
 
 ## Conclusión
 
-El capítulo 10 de **Brassard & Bratley (2006)** destaca que los algoritmos probabilistas no solo son herramientas teóricas, sino que tienen una enorme aplicabilidad práctica. Su eficiencia, simplicidad y capacidad para enfrentar problemas complejos los hacen indispensables en la era moderna de la informática, especialmente en áreas como la criptografía y la inteligencia artificial.
+Los algoritmos probabilistas son una herramienta poderosa en la caja de herramientas del diseñador algorítmico moderno. A través de técnicas como Monte Carlo y Las Vegas, permiten **encontrar soluciones rápidas, eficientes y altamente escalables**, incluso cuando el problema es incierto o costoso de abordar con lógica tradicional.
 
-Comprender la diferencia entre los tipos de algoritmos probabilistas y saber cuándo usarlos es una habilidad clave para cualquier desarrollador de algoritmos avanzados.
+El enfoque presentado por **Brassard & Bratley (2006)** no solo introduce los fundamentos teóricos, sino que también ilustra aplicaciones reales que hoy sustentan áreas como la criptografía y la inteligencia computacional.
 
 ---
