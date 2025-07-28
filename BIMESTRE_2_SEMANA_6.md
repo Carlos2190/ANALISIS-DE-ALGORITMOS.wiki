@@ -26,7 +26,7 @@ Los algoritmos probabilistas se apoyan en **generadores de números aleatorios**
 
 ---
 
-## Ejemplos del Libro
+## Ejemplos 
 
 1. **Pruebas de primalidad (Monte Carlo):**
    - En lugar de verificar todos los posibles divisores, el algoritmo elige bases aleatorias y prueba propiedades que solo los primos cumplen.
