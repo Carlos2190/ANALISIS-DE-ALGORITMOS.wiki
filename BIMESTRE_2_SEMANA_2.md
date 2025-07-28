@@ -29,4 +29,27 @@ El algoritmo de Dijkstra se basa en:
 
 Este algoritmo se apoya en:
 - **Subestructura óptima:** el camino más corto hacia un nodo incluye caminos más cortos hacia los nodos anteriores.
-- **Elección voraz:** se garantiza que el nodo con menor distancia al ser
+- **Elección voraz:** se garantiza que el nodo con menor distancia al ser seleccionado no será mejorado después.
+
+---
+
+## Algoritmo de Dijkstra
+
+1. Inicializar todas las distancias como ∞ excepto la fuente, que se pone en 0.
+2. Marcar todos los nodos como no visitados.
+3. Mientras haya nodos no visitados:
+   - Escoger el nodo con menor distancia conocida.
+   - Marcarlo como visitado.
+   - Para cada vecino, si el camino a través del nodo actual es más corto, actualizar su distancia.
+
+### Complejidad:
+- **O(V²)** usando listas simples.
+- **O((V + E) log V)** usando colas de prioridad (heap binario).
+
+---
+
+## Conclusión
+
+El subtema **6.4: Caminos mínimos en grafos** demuestra cómo un algoritmo voraz como **Dijkstra** puede hallar soluciones óptimas cuando se cumplen condiciones específicas. Esta lectura refuerza la idea de que los algoritmos voraces son valiosos cuando se identifican correctamente las propiedades del problema, como la subestructura óptima y la elección segura en cada paso.
+
+---
