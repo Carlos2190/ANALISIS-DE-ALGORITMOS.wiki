@@ -54,7 +54,7 @@ Un algoritmo voraz sigue este enfoque:
 
 ---
 
-## 🧪 Aplicaciones Prácticas
+## Aplicaciones Prácticas
 
 - Diseño de redes (MST)
 - Compresión de datos (Huffman)
@@ -63,7 +63,7 @@ Un algoritmo voraz sigue este enfoque:
 
 ---
 
-## ✅ Conclusión
+## Conclusión
 
 Los algoritmos voraces son una herramienta poderosa en el diseño algorítmico. Cuando se aplican en el contexto adecuado, pueden ofrecer soluciones eficientes y elegantes. Sin embargo, es crucial identificar si el problema tiene las propiedades necesarias para que la estrategia voraz funcione correctamente.
 
